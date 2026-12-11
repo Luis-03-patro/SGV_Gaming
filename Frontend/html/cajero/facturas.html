@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facturación - SGV GAMING</title>
+    <link rel="stylesheet" href="../css/cajero/facturas.css">
+</head>
+<body>
+    <div class="mythic-backdrop" aria-hidden="true">
+        <div class="backdrop-moon"></div>
+        <div class="backdrop-mountains"></div>
+        <div class="backdrop-mist"></div>
+    </div>
+
+    <main class="invoice-app">
+        <header class="invoice-topbar">
+            <a class="brand" href="dashboard.html" aria-label="Volver al dashboard">
+                <img src="../../img/logo gaming.png" alt="">
+                <span>SGV <strong>GAMING</strong><small>GESTIÓN DE VENTAS</small></span>
+            </a>
+            <div class="topbar-actions">
+                <a id="back-to-dashboard" class="back-button" href="dashboard.html">VOLVER AL DASHBOARD</a>
+                <button id="logout-button" class="logout-button" type="button">CERRAR SESIÓN</button>
+            </div>
+        </header>
+
+        <section class="page-intro">
+            <span class="eyebrow">ARCHIVO DE COMERCIO · SGV</span>
+            <h1>Facturación</h1>
+            <p>Consulta e imprime los comprobantes de tus ventas.</p>
+        </section>
+
+        <div class="invoice-layout">
+            <section class="history-panel" aria-labelledby="history-title">
+                <div class="panel-heading">
+                    <span class="panel-mark" aria-hidden="true"></span>
+                    <div>
+                        <span class="eyebrow">REGISTRO DE VENTAS</span>
+                        <h2 id="history-title">Historial de facturas</h2>
+                    </div>
+                </div>
+
+                <form id="invoice-search-form" class="search-form">
+                    <label class="sr-only" for="invoice-query">Número de factura o cliente</label>
+                    <input id="invoice-query" name="query" type="search" placeholder="N.º de factura o cliente">
+                    <button class="mythic-button" type="submit" data-arcade-sound="invoiceSearch">BUSCAR</button>
+                </form>
+                <p id="invoice-status" class="invoice-status" role="status" aria-live="polite">Aún no hay facturas registradas.</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>N.º factura</th>
+                                <th>Fecha</th>
+                                <th>Cliente</th>
+                                <th>Total</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody id="invoice-list">
+                            <tr><td colspan="5" class="empty-row">Sin facturas para mostrar</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <article class="receipt-card" aria-labelledby="receipt-heading">
+                <div class="receipt-topline"><span></span><span></span></div>
+                <header class="receipt-header">
+                    <span class="store-kicker">COMPROBANTE DE VENTA</span>
+                    <h2 id="receipt-heading">SGV GAMING STORE</h2>
+                    <p>NIT: — <span aria-hidden="true">·</span> Barranquilla</p>
+                </header>
+
+                <div class="receipt-meta">
+                    <div><span>Factura N.º</span><strong>—</strong></div>
+                    <div><span>Fecha</span><strong>—</strong></div>
+                    <div><span>Cajero</span><strong>—</strong></div>
+                    <div><span>Cliente</span><strong>—</strong></div>
+                    <div><span>Documento</span><strong>—</strong></div>
+                </div>
+
+                <div class="receipt-items">
+                    <table>
+                        <thead><tr><th>Cant.</th><th>Producto</th><th>Subtotal</th></tr></thead>
+                        <tbody><tr><td colspan="3" class="receipt-empty">Selecciona una factura para ver sus productos.</td></tr></tbody>
+                    </table>
+                </div>
+
+                <div class="receipt-totals">
+                    <div><span>Subtotal</span><strong>—</strong></div>
+                    <div><span>Impuestos (IVA)</span><strong>—</strong></div>
+                    <div class="grand-total"><span>Total a pagar</span><strong>—</strong></div>
+                    <div><span>Método de pago</span><strong>—</strong></div>
+                </div>
+
+                <footer class="receipt-footer">
+                    <p>Gracias por tu compra, Gamer.</p>
+                    <span>QUE TU AVENTURA CONTINÚE</span>
+                </footer>
+                <div class="receipt-bottomline" aria-hidden="true"></div>
+                <button id="print-invoice" class="mythic-button print-button" type="button" data-arcade-sound="invoicePrint" disabled>IMPRIMIR / GUARDAR PDF</button>
+            </article>
+        </div>
+    </main>
+
+    <script src="../../js/cajero/arcade-audio.js"></script>
+    <script src="../../js/cajero/facturas.js"></script>
+</body>
+</html>

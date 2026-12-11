@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Ventas - Dashboard Cajero</title>
+    <link rel="stylesheet" href="../css/cajero/dashboard.css">
+</head>
+
+<body>
+    <div class="mk-arena" aria-hidden="true">
+        <div class="arena-sky"></div>
+        <div class="arena-moon"></div>
+        <div class="arena-grid"></div>
+        <div class="arena-temple"></div>
+        <div class="arena-floor"></div>
+        <div class="arena-fighters">
+            <div class="arena-fighter fighter-left" aria-label="Luchador guardián">
+                <div class="fighter-shadow"></div>
+                <div class="fighter-sprite">
+                    <span class="fighter-head"><i></i></span>
+                    <span class="fighter-torso"></span>
+                    <span class="fighter-belt"></span>
+                    <span class="fighter-arm fighter-arm-back"></span>
+                    <span class="fighter-arm fighter-arm-front"></span>
+                    <span class="fighter-leg fighter-leg-back"></span>
+                    <span class="fighter-leg fighter-leg-front"></span>
+                </div>
+            </div>
+            <div class="arena-fighter fighter-right" aria-label="Luchadora sombra">
+                <div class="fighter-shadow"></div>
+                <div class="fighter-sprite">
+                    <span class="fighter-head"><i></i></span>
+                    <span class="fighter-torso"></span>
+                    <span class="fighter-belt"></span>
+                    <span class="fighter-arm fighter-arm-back"></span>
+                    <span class="fighter-arm fighter-arm-front"></span>
+                    <span class="fighter-leg fighter-leg-back"></span>
+                    <span class="fighter-leg fighter-leg-front"></span>
+                </div>
+            </div>
+            <span class="impact-flash" aria-hidden="true"></span>
+        </div>
+    </div>
+
+    <main class="dashboard-shell">
+        <aside class="sidebar" aria-label="Navegación del cajero">
+            <a class="brand" href="dashboard.html" aria-label="SGV Gaming">
+                <img class="brand-mark" src="../../img/logo gaming.png" alt="GAMIN">
+                <span class="brand-name">SGV GAMING</span>
+            </a>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" type="button" data-section="Dashboard" aria-current="page">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 3h8v8H3V3Zm10 0h8v5h-8V3ZM3 13h8v8H3v-8Zm10-3h8v11h-8V10Z" />
+                    </svg>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Caja">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5h18v14H3V5Zm2 2v10h14V7H5Zm2 3h10v2H7v-2Zm2 4h6v2H9v-2Z" />
+                    </svg>
+                    <span>Caja</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Punto Venta">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M3 4h2l2 12h12l2-9H6L5 3H3v1Zm5 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" />
+                    </svg>
+                    <span>Punto Venta</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Facturas">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 2h14v20l-3-2-4 2-4-2-3 2V2Zm3 5v2h8V7H8Zm0 4v2h8v-2H8Zm0 4v2h5v-2H8Z" />
+                    </svg>
+                    <span>Facturas</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Clientes">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7-1a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3 21v-2c0-3.3 2.7-6 6-6s6 2.7 6 6v2H3Zm12-7c3 0 5.5 2 6 5v2h-4v-2c0-2-.7-3.7-2-5Z" />
+                    </svg>
+                    <span>Clientes</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                <span>CAJA ACTIVA</span>
+            </div>
+        </aside>
+
+        <section class="workspace">
+            <header class="topbar">
+                <div class="fight-hud" aria-label="Marcador de combate decorativo">
+                    <div class="health-unit health-left">
+                        <span class="fighter-name">GUARDIÁN</span>
+                        <div class="health-frame">
+                            <span id="left-health" class="health-fill" role="progressbar"
+                                aria-label="Energía del Guardián" aria-valuemin="0" aria-valuemax="100"
+                                aria-valuenow="100"></span>
+                        </div>
+                    </div>
+                    <div class="fight-center">
+                        <strong id="fight-timer" aria-label="Contador">99</strong>
+                        <span>ROUND 01</span>
+                    </div>
+                    <div class="health-unit health-right">
+                        <span class="fighter-name">SOMBRA</span>
+                        <div class="health-frame">
+                            <span id="right-health" class="health-fill" role="progressbar"
+                                aria-label="Energía de Sombra" aria-valuemin="0" aria-valuemax="100"
+                                aria-valuenow="100"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-heading">
+                    <span>SGV GAMING</span>
+                    <strong id="section-title">DASHBOARD DE TURNO - CAJERO</strong>
+                </div>
+                <div class="cashier-tools">
+                    <button class="icon-button" type="button" aria-label="Notificaciones">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 16v-5a6 6 0 0 0-12 0v5l-2 2v1h16v-1l-2-2Zm-8 4h4a2 2 0 0 1-4 0Z" />
+                        </svg>
+                    </button>
+                    <div class="cashier-profile">
+                        <span class="profile-avatar">CJ</span>
+                        <div><strong>Cajero</strong><small id="cashier-name">Juan</small></div>
+                    </div>
+                    <button id="logout-button" class="logout-button" type="button">CERRAR SESIÓN</button>
+                </div>
+            </header>
+
+            <div id="main-panel" class="main-panel"></div>
+        </section>
+    </main>
+
+    <script src="../../js/cajero/arcade-audio.js"></script>
+    <script src="../../js/cajero/dashboard.js"></script>
+</body>
+
+</html>

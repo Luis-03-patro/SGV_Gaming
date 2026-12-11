@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Ventas - Dashboard Administrador</title>
+    <link rel="stylesheet" href="../../css/administrador/dashboard.css">
+</head>
+
+<body>
+    <div class="west-scene" aria-hidden="true">
+        <div class="dawn-sun"></div>
+        <div class="mountain mountain-back"></div>
+        <div class="mountain mountain-front"></div>
+        <div class="pine pine-left"><span></span><span></span><span></span></div>
+        <div class="pine pine-right"><span></span><span></span><span></span></div>
+        <div class="west-rider">
+            <div class="rider-hat"></div>
+            <div class="rider-head"></div>
+            <div class="rider-torso"></div>
+            <div class="rider-coat"></div>
+            <div class="rider-leg rider-leg-left"></div>
+            <div class="rider-leg rider-leg-right"></div>
+        </div>
+        <div class="west-horse">
+            <div class="horse-body"></div>
+            <div class="horse-neck"></div>
+            <div class="horse-head"></div>
+            <div class="horse-leg horse-leg-one"></div>
+            <div class="horse-leg horse-leg-two"></div>
+            <div class="horse-leg horse-leg-three"></div>
+            <div class="horse-leg horse-leg-four"></div>
+            <div class="horse-tail"></div>
+        </div>
+        <div class="west-fog"></div>
+        <div class="dust dust-one"></div>
+        <div class="dust dust-two"></div>
+        <div class="dust dust-three"></div>
+        <div class="dust dust-four"></div>
+        <div class="dust dust-five"></div>
+        <div class="dust dust-six"></div>
+    </div>
+
+    <main class="dashboard-shell">
+        <aside class="sidebar" aria-label="Navegación del administrador">
+            <a class="brand" href="dashboard.html" aria-label="Sistema de Gestión de Ventas">
+                <img class="brand-mark" src="../../img/logo gaming.png" alt="GAMIN">
+                <span class="brand-name">SISTEMA DE GESTIÓN DE VENTAS</span>
+            </a>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" type="button" data-section="Dashboard" aria-current="page">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 3h8v8H3V3Zm10 0h8v5h-8V3ZM3 13h8v8H3v-8Zm10-3h8v11h-8V10Z" />
+                    </svg>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Caja">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5h18v14H3V5Zm2 2v10h14V7H5Zm2 3h10v2H7v-2Zm2 4h6v2H9v-2Z" />
+                    </svg>
+                    <span>Caja</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Punto Venta">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M3 4h2l2 12h12l2-9H6L5 3H3v1Zm5 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z" />
+                    </svg>
+                    <span>Punto Venta</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Facturas">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 2h14v20l-3-2-4 2-4-2-3 2V2Zm3 5v2h8V7H8Zm0 4v2h8v-2H8Zm0 4v2h5v-2H8Z" />
+                    </svg>
+                    <span>Facturas</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Productos">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m12 2 9 5-9 5-9-5 9-5ZM3 9l9 5 9-5v9l-9 5-9-5V9Z" />
+                    </svg>
+                    <span>Productos</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Clientes">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7-1a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3 21v-2c0-3.3 2.7-6 6-6s6 2.7 6 6v2H3Zm12-7c3 0 5.5 2 6 5v2h-4v-2c0-2-.7-3.7-2-5Z" />
+                    </svg>
+                    <span>Clientes</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Inventario">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 7h18v14H3V7Zm2-5h14l2 5H3l2-5Zm2 7v10h10V9H7Zm2 2h6v2H9v-2Z" />
+                    </svg>
+                    <span>Inventario</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Reportes">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M4 3h16v18H4V3Zm3 13h2v2H7v-2Zm0-4h2v2H7v-2Zm0-4h2v2H7V8Zm4 8h6v2h-6v-2Zm0-4h6v2h-6v-2Zm0-4h6v2h-6V8Z" />
+                    </svg>
+                    <span>Reportes</span>
+                </button>
+                <button class="nav-item" type="button" data-section="Usuarios">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm-8 10v-2c0-4.4 3.6-8 8-8s8 3.6 8 8v2H4Z" />
+                    </svg>
+                    <span>Usuarios</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                <span>Sistema activo</span>
+            </div>
+        </aside>
+
+        <section class="workspace">
+            <header class="topbar">
+                <div class="section-heading">
+                    <span>SISTEMA DE GESTIÓN DE VENTAS</span>
+                    <strong id="section-title">DASHBOARD GLOBAL - ADMINISTRACIÓN</strong>
+                </div>
+                <div class="admin-tools">
+                    <button class="icon-button" type="button" aria-label="Notificaciones">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 16v-5a6 6 0 0 0-12 0v5l-2 2v1h16v-1l-2-2Zm-8 4h4a2 2 0 0 1-4 0Z" />
+                        </svg>
+                    </button>
+                    <div class="admin-profile">
+                        <span class="profile-avatar">AL</span>
+                        <div>
+                            <strong>Administrador</strong>
+                            <small>Admin</small>
+                        </div>
+                    </div>
+                    <button id="logout-button" class="logout-button" type="button" aria-label="Cerrar sesión">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M10 3H4v18h6v-2H6V5h4V3Zm5.59 4L14 8.41 16.59 11H8v2h8.59L14 15.59 15.59 17l5-5-5-5Z" />
+                        </svg>
+                        <span>CERRAR SESIÓN</span>
+                    </button>
+                </div>
+            </header>
+
+            <div id="main-panel" class="main-panel"></div>
+        </section>
+    </main>
+
+    <script src="../../js/cajero/dashboard_admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Ventas gaming</title>
+    <link rel="stylesheet" href="../html/css/login.css">
+</head>
+<body class="splash-active">
+    <section id="splash-screen" class="splash-screen" aria-label="Cargando Sistema de Gestión de Ventas">
+        <div class="splash-grid" aria-hidden="true"></div>
+        <div class="pixel-city" aria-hidden="true">
+            <div class="pixel-sun"></div>
+            <div class="pixel-skyline">
+                <span class="pixel-building building-a"></span>
+                <span class="pixel-building building-b"></span>
+                <span class="pixel-building building-c"></span>
+                <span class="pixel-building building-d"></span>
+                <span class="pixel-building building-e"></span>
+            </div>
+            <div class="pixel-palm palm-a"><i></i><i></i><i></i></div>
+            <div class="pixel-palm palm-b"><i></i><i></i><i></i></div>
+            <div class="pixel-road">
+                <span class="road-line road-line-a"></span>
+                <span class="road-line road-line-b"></span>
+                <div class="pixel-car car-a">
+                    <span class="car-body"></span>
+                    <span class="car-window"></span>
+                    <span class="car-wheel wheel-a"></span>
+                    <span class="car-wheel wheel-b"></span>
+                </div>
+                <div class="pixel-car car-b">
+                    <span class="car-body"></span>
+                    <span class="car-window"></span>
+                    <span class="car-wheel wheel-a"></span>
+                    <span class="car-wheel wheel-b"></span>
+                </div>
+            </div>
+            <div class="pixel-character character-a">
+                <span class="character-head"></span>
+                <span class="character-shirt"></span>
+                <span class="character-leg character-leg-a"></span>
+                <span class="character-leg character-leg-b"></span>
+            </div>
+            <div class="pixel-character character-b">
+                <span class="character-head"></span>
+                <span class="character-shirt"></span>
+                <span class="character-leg character-leg-a"></span>
+                <span class="character-leg character-leg-b"></span>
+            </div>
+        </div>
+        <div class="splash-pixels" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="splash-content">
+            <div class="splash-logo-wrap">
+                <span class="logo-corner logo-corner-left" aria-hidden="true"></span>
+                <img src="../img/logo gaming.png" alt="GAMIN - Sistema de Gestión de Ventas" class="splash-logo">
+                <span class="logo-corner logo-corner-right" aria-hidden="true"></span>
+            </div>
+            <p class="splash-title">SISTEMA DE GESTIÓN DE VENTAS</p>
+            <div class="loading-area">
+                <div class="loading-label">
+                    <span>INICIANDO SISTEMA</span>
+                    <span id="loading-percent">0%</span>
+                </div>
+                <div class="pixel-progress" role="progressbar" aria-label="Cargando sistema" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <span class="pixel-progress-fill"></span>
+                </div>
+            </div>
+        </div>
+        <div class="splash-vignette" aria-hidden="true"></div>
+    </section>
+
+    <section id="dashboard-transition" class="dashboard-transition" aria-hidden="true">
+        <div class="transition-sun"></div>
+        <div class="transition-mountains"></div>
+        <div class="transition-fog"></div>
+        <div class="transition-horse">
+            <span class="horse-silhouette"></span>
+            <span class="rider-silhouette"></span>
+        </div>
+        <div class="transition-fight-scene" aria-hidden="true">
+            <div class="transition-fight-sky"></div>
+            <div class="transition-fight-moon"></div>
+            <div class="transition-fight-ruins"></div>
+            <div class="transition-fight-floor"></div>
+            <div class="transition-fight-hud">
+                <div class="transition-health-unit">
+                    <span>GUARDIÁN</span>
+                    <div class="transition-health-track"><i></i></div>
+                </div>
+                <strong class="transition-fight-timer">99</strong>
+                <div class="transition-health-unit transition-health-right">
+                    <span>SOMBRA</span>
+                    <div class="transition-health-track"><i></i></div>
+                </div>
+            </div>
+            <div class="transition-fight-title">FIGHT!</div>
+            <div class="transition-fighter transition-fighter-left">
+                <span class="transition-fighter-head"></span>
+                <span class="transition-fighter-body"></span>
+                <span class="transition-fighter-arm transition-fighter-arm-back"></span>
+                <span class="transition-fighter-arm transition-fighter-arm-front"></span>
+                <span class="transition-fighter-leg transition-fighter-leg-back"></span>
+                <span class="transition-fighter-leg transition-fighter-leg-front"></span>
+            </div>
+            <div class="transition-fighter transition-fighter-right">
+                <span class="transition-fighter-head"></span>
+                <span class="transition-fighter-body"></span>
+                <span class="transition-fighter-arm transition-fighter-arm-back"></span>
+                <span class="transition-fighter-arm transition-fighter-arm-front"></span>
+                <span class="transition-fighter-leg transition-fighter-leg-back"></span>
+                <span class="transition-fighter-leg transition-fighter-leg-front"></span>
+            </div>
+        </div>
+        <div class="transition-vignette"></div>
+        <div class="transition-content">
+            <span class="transition-kicker">SGV GAMING</span>
+            <strong id="transition-role-title">DASHBOARD ADMINISTRADOR</strong>
+            <span class="transition-loading">Preparando sistema...</span>
+        </div>
+    </section>
+
+    <main class="login-page">
+        <div class="scene" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+            <div class="airship" aria-hidden="true">
+                <div class="airship-envelope">
+                    <span class="airship-message">THE WORLD IS YOURS</span>
+                </div>
+                <span class="airship-cable"></span>
+                <span class="airship-gondola"></span>
+            </div>
+            <div class="city">
+                <span class="building building-one"></span>
+                <span class="building building-two"></span>
+                <span class="building building-three"></span>
+                <span class="building building-four"></span>
+                <span class="building building-five"></span>
+                <span class="building building-six"></span>
+            </div>
+            <div class="palm palm-left"><span></span></div>
+            <div class="palm palm-right"><span></span></div>
+            <div class="retro-character">
+                <div class="character-head"></div>
+                <div class="character-hair"></div>
+                <div class="character-neck"></div>
+                <div class="character-torso"></div>
+                <div class="character-arm character-arm-left"></div>
+                <div class="character-arm character-arm-right"></div>
+                <div class="character-weapon">
+                    <span class="weapon-barrel"></span>
+                    <span class="weapon-stock"></span>
+                    <span class="weapon-magazine"></span>
+                    <span class="weapon-muzzle-flash"></span>
+                    <span class="weapon-smoke"></span>
+                </div>
+                <div class="character-leg character-leg-left"></div>
+                <div class="character-leg character-leg-right"></div>
+            </div>
+            <div class="sea"><span></span></div>
+        </div>
+
+        <h1 class="system-title">SISTEMA DE GESTIÓN DE VENTAS</h1>
+
+        <section class="login-card" aria-label="Inicio de sesión">
+            <div class="avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img">
+                    <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-5.01 0-9 2.69-9 6v1h18v-1c0-3.31-3.99-6-9-6Z"/>
+                </svg>
+            </div>
+
+            <form id="login-form" novalidate>
+                <div class="field">
+                    <label for="username">Usuario</label>
+                    <div class="input-wrap">
+                        <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-5.01 0-9 2.69-9 6v1h18v-1c0-3.31-3.99-6-9-6Z"/>
+                        </svg>
+                        <input id="username" name="username" type="text" placeholder="Ingrese su usuario" autocomplete="username" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="password">Contraseña</label>
+                    <div class="input-wrap">
+                        <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M17 8V6a5 5 0 0 0-10 0v2H5v14h14V8h-2ZM9 6a3 3 0 0 1 6 0v2H9V6Zm8 14H7v-10h10v10Z"/>
+                        </svg>
+                        <input id="password" name="password" type="password" placeholder="Ingrese su contraseña" autocomplete="current-password" required>
+                        <button id="toggle-password" class="toggle-password" type="button" aria-label="Mostrar contraseña" aria-pressed="false">
+                            <svg class="eye-open" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 5C5.5 5 2 12 2 12s3.5 7 10 7 10-7 10-7-3.5-7-10-7Zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-2a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <button id="login-button" class="login-button" type="submit">INICIAR SESIÓN</button>
+                <p id="message" class="message" role="alert" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="../js/login.js"></script>
+</body>
+</html>
